@@ -35,3 +35,34 @@ Valos introducidos por los cuales filtraremos
 </td>
 </tr>
 </tbody></table>
+
+<table role="table">
+<tbody><tr><th colspan="3">
+Request
+</th></tr>
+<tr><th colspan="3">
+GET Route::get('hola/{id?}
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Description
+</th>
+</tr>
+<tr>
+<td>
+id
+</td>
+<td>
+integer
+</td>
+<td>
+Descarga de fichero json por el id introducido
+</td>
+</tr>
+</tbody></table>
